@@ -57,6 +57,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .wrap{max-width:900px;margin:auto;padding-inline:24px}
 section{padding-block:36px;border-bottom:1px solid var(--line)}section:last-of-type{border:0}
 .soft{color:var(--soft)}
+.now-work{margin:26px 0}.now-work p{margin:8px 0 0}.now-media{display:flex;gap:14px 20px;margin-top:16px}.now-media figure{margin:0;flex:1.474 1 0;min-width:0}.now-media .tall{flex-grow:.893}.now-media img,.now-media video{display:block;width:100%;height:auto;border-radius:6px}.now-media video{aspect-ratio:400/448;background:#111}
+@media(max-width:720px){.now-media{flex-direction:column}.now-media figure{flex:none}}
 .row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 26px;margin:0 0 18px}.row:last-child{margin-bottom:0}
 .row dt{font-weight:600}.row dd{margin:0}.row p{margin:2px 0 0}.row ul{margin-top:8px}.row li{margin-bottom:6px}
 @media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}}
@@ -105,6 +107,14 @@ nav a{padding:12px 0;text-decoration:none;flex:none}nav a:hover{text-decoration:
   <h2>Research</h2>
   <p>I study reinforcement learning for tasks whose reward depends on a long sequence of events. Standard methods learn these tasks slowly, and the policies they produce are hard to explain. My methods recover the structure of the task from experience, as reward machines and causal temporal logic formulas, and use it to guide learning.</p>
   <p>Since starting my PhD in 2023, I have had eleven papers on this work published or accepted, seven of them as first author. Code is public for ten of the eleven.</p>
+  <div class="now-work">
+    <h3>Current work: the ALOHA robot</h3>
+    <p>I am now working with <a href="https://aloha-2.github.io/">ALOHA</a>, a robot platform with two arms. In the video, the real robot performs three card monte: it deals three cards face down, then lifts each one to show its face. In simulation, it performs the Chop Cup, the belief manipulation task from my <a href="https://doi.org/10.1109/LCSYS.2026.3709814">IEEE L-CSS 2026</a> paper, and leads an audience to a false belief about where the ball is.</p>
+    <div class="now-media">
+      <figure class="tall"><video src="three-card-monte.mp4" poster="three-card-monte.jpg" width="400" height="448" controls muted playsinline preload="none" aria-label="The real ALOHA robot deals three playing cards face down onto a box, then lifts each card to show its face. No sound."></video><figcaption>Three card monte on the real robot, at 3x speed.</figcaption></figure>
+      <figure><img src="aloha.jpg" width="1120" height="760" loading="lazy" alt="Two ALOHA robot arms in simulation: one holds a gold cup, the other is about to drop a red ball into it"><figcaption>ALOHA performing the Chop Cup in MuJoCo. Robot model from <a href="https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha">MuJoCo Menagerie</a>.</figcaption></figure>
+    </div>
+  </div>
   <dl style="margin:22px 0">
     <div class="row"><dt>Belief reasoning</dt><dd>In BEQRM (Belief-based Epistemic Q-Learning for Reward Machines), an agent acts on what an observer believes. A SAT solver derives those beliefs from what the observer has seen (<a href="https://doi.org/10.1109/LCSYS.2026.3709814">IEEE L-CSS 2026</a>).</dd></div>
     <div class="row"><dt>Causal rule learning</dt><dd>The agent learns a policy together with a temporal logic formula for what causes the reward. I have developed this for single agents (<a href="https://proceedings.mlr.press/v288/partovi-aria25a.html">NeuS 2025</a>), cooperative teams (<a href="https://ieeexplore.ieee.org/abstract/document/11616524/">ACC 2026</a>), competing agents (<a href="https://doi.org/10.1109/LCSYS.2025.3645286">IEEE L-CSS 2025</a>) and networks (<a href="https://arxiv.org/abs/2601.02666">AAAI-26 Bridge</a>).</dd></div>
@@ -422,7 +432,7 @@ draw();
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches,links=[...document.querySelectorAll('.menu a')];
 if(!still){
   const reveal=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');e.target.classList.remove('wait');reveal.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('main h2,main h3:not(.row h3,.pub h3,.half h3),main section>p,.row,.news li,.pub,#more li,#teaching li,#service li').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('wait');reveal.observe(el)}});
+  document.querySelectorAll('main h2,main h3:not(.row h3,.now-work h3,.pub h3,.half h3),main section>p,.now-work,.row,.news li,.pub,#more li,#teaching li,#service li').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('wait');reveal.observe(el)}});
   const figures=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>=.6)e.target.classList.add('play');else if(!e.isIntersecting)e.target.classList.remove('play')}),{threshold:[0,.6]});
   document.querySelectorAll('.thumb').forEach(t=>{
     figures.observe(t);
