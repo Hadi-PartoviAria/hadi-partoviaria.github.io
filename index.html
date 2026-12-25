@@ -7,6 +7,39 @@
 <meta name="description" content="Hadi Partovi Aria is a PhD student at Arizona State University. He works on reinforcement learning agents that reason with logic about beliefs and causes.">
 <meta property="og:title" content="Hadi Partovi Aria">
 <meta property="og:description" content="Reinforcement learning agents that reason with logic about beliefs and causes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hadi-partoviaria.github.io/">
+<meta property="og:image" content="https://hadi-partoviaria.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hadi Partovi Aria, PhD student at Arizona State University">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hadi-partoviaria.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Hadi Partovi Aria",
+    "url": "https://hadi-partoviaria.github.io/",
+    "image": "https://hadi-partoviaria.github.io/photo.jpg",
+    "jobTitle": "PhD student in mechanical engineering",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "Arizona State University", "url": "https://www.asu.edu/"},
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "University of Tehran"},
+      {"@type": "CollegeOrUniversity", "name": "Iran University of Science and Technology"}
+    ],
+    "knowsAbout": ["Reinforcement learning", "Reward machines", "Epistemic logic", "Temporal logic", "Causal inference", "Multi-agent systems"],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=VF0dF1YAAAAJ",
+      "https://github.com/Hadi-PartoviAria",
+      "https://www.linkedin.com/in/hadi-partovi-aria-912858162/"
+    ]
+  }
+}
+</script>
 <style>
 @font-face{font-family:Schibsted;src:url(schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:SourceSans;src:url(source-sans.woff2) format("woff2");font-weight:200 900;font-display:swap}
@@ -23,17 +56,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .wrap{max-width:900px;margin:auto;padding-inline:24px}
 section{padding-block:36px;border-bottom:1px solid var(--line)}section:last-of-type{border:0}
 .soft{color:var(--soft)}
+.row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 26px;margin:0 0 18px}.row:last-child{margin-bottom:0}
+.row dt{font-weight:600}.row dd{margin:0}.row p{margin:2px 0 0}.row ul{margin-top:8px}.row li{margin-bottom:6px}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.hello{display:flex;gap:32px;align-items:center;padding-block:44px 32px}
+.hello{display:flex;gap:32px;align-items:flex-start;padding-block:44px 32px}
 .photo{width:200px;height:200px;object-fit:cover;border-radius:12px;flex:none}
 .hello p{margin:6px 0 0}
 .reach{display:flex;flex-wrap:wrap;gap:0 20px}.reach a{padding:8px 0}
-.topics{color:var(--soft)}
+.reach{align-items:center;margin-top:12px}.reach .cv{background:var(--cobalt);color:#fff;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:6px}.reach .cv:hover{background:var(--ink);color:var(--bg)}
+.hello .lead{margin-top:14px;font-size:20px;line-height:1.45}
 .hello .open{background:var(--true);padding:12px 16px;border-radius:6px;margin-top:16px}
 nav{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);z-index:2}
 nav .wrap{display:flex;gap:4px 22px;overflow-x:auto}
@@ -46,29 +83,31 @@ nav a{padding:12px 0;text-decoration:none;flex:none}nav a:hover{text-decoration:
     <h1>Hadi Partovi Aria</h1>
     <p>PhD student in mechanical engineering, Arizona State University</p>
     <p>Neuro-symbolic Intelligent Cyber-physical systEms (NICE) Lab, advised by <a href="https://sites.google.com/site/zhexudavid00710/research">Zhe Xu</a></p>
+    <p class="lead">I develop reinforcement learning methods that use formal logic and causal inference, so that agents learn long tasks from less experience and produce rules a person can read.</p>
     <div class="reach">
+      <a class="cv" href="Hadi_Partovi_Aria_CV.pdf" download>Download CV</a>
       <a href="mailto:h.p.aria96@gmail.com">h.p.aria96@gmail.com</a>
-      <a href="Hadi_Partovi_Aria_CV.pdf" download>Download CV</a>
       <a href="https://scholar.google.com/citations?user=VF0dF1YAAAAJ">Google Scholar</a>
       <a href="https://github.com/Hadi-PartoviAria">GitHub</a>
       <a href="https://www.linkedin.com/in/hadi-partovi-aria-912858162/">LinkedIn</a>
     </div>
-    <p class="topics">Reinforcement learning, reward machines, epistemic logic, temporal logic, causal inference, multi-agent systems</p>
-    <p class="open"><b>Open to research internships now</b>, and to postdoc and industry research roles from 2028, when I expect to graduate.</p>
+    <p class="open">I am seeking research internships now, and postdoctoral or industry research positions from 2028, when I expect to graduate.</p>
   </div>
 </header>
-<nav aria-label="Sections"><div class="wrap"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="Hadi_Partovi_Aria_CV.pdf" download>CV</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="#contact">Contact</a></div></nav>
 
 <main class="wrap">
-<section id="about">
-  <h2>About</h2>
-  <p>I am a PhD student at Arizona State University, working with Zhe Xu in the NICE Lab. I build reinforcement learning agents that reason with logic: about what others believe, and about which earlier events caused a reward.</p>
-  <ul>
-    <li><b>Beliefs.</b> In BEQRM (IEEE L-CSS 2026), an agent acts on what an observer believes. A SAT solver derives those beliefs from what the observer saw.</li>
-    <li><b>Causes.</b> A family of methods learns a policy together with a readable temporal logic rule for what causes the reward (NeuS 2025, ACC 2026, L-CSS 2025, AAAI-26 Bridge).</li>
-    <li><b>Teams.</b> Work with TU Dortmund uses causal knowledge to train agents separately and still guarantee the joint task (ECML PKDD 2025).</li>
-  </ul>
-  <p style="margin:14px 0 0">I came to this from mechanics and control. Before my PhD I worked on fuel cell prognostics, vibration energy harvesting, and a cable-driven rehabilitation robot for patients with cerebral palsy.</p>
+<section id="research">
+  <h2>Research</h2>
+  <p>I study reinforcement learning for tasks whose reward depends on a long sequence of events. Standard methods learn these tasks slowly, and the policies they produce are hard to explain. My methods recover the structure of the task from experience, as reward machines and causal temporal logic formulas, and use it to guide learning.</p>
+  <p>Since starting my PhD in 2023, I have had eleven papers on this work published or accepted, seven of them as first author. Code is public for ten of the eleven.</p>
+  <dl style="margin:22px 0">
+    <div class="row"><dt>Belief reasoning</dt><dd>In BEQRM (Belief-Enhanced Q-Learning for Reward Machines), an agent acts on what an observer believes. A SAT solver derives those beliefs from what the observer has seen (<a href="https://doi.org/10.1109/LCSYS.2026.3709814">IEEE L-CSS 2026</a>).</dd></div>
+    <div class="row"><dt>Causal rule learning</dt><dd>The agent learns a policy together with a temporal logic formula for what causes the reward. I have developed this for single agents (<a href="https://proceedings.mlr.press/v288/partovi-aria25a.html">NeuS 2025</a>), cooperative teams (<a href="https://ieeexplore.ieee.org/abstract/document/11616524/">ACC 2026</a>), competing agents (<a href="https://doi.org/10.1109/LCSYS.2025.3645286">IEEE L-CSS 2025</a>) and networks (<a href="https://arxiv.org/abs/2601.02666">AAAI-26 Bridge</a>).</dd></div>
+    <div class="row"><dt>Multi-agent systems</dt><dd>With collaborators at TU Dortmund, I use causal knowledge to train agents separately while still guaranteeing the joint task (<a href="https://doi.org/10.1007/978-3-032-06106-5_5">ECML PKDD 2025</a>).</dd></div>
+  </dl>
+  <p>I test these methods in simulated case studies: driving with ambiguous road conditions, traffic signal control, factory assembly and gene regulation.</p>
+  <p style="margin:0">My background is in mechanics and control. Before my PhD I worked on fuel cell prognostics, vibration energy harvesting and a cable-driven rehabilitation robot for patients with cerebral palsy.</p>
 </section>
 
 <style>
@@ -105,6 +144,8 @@ details{grid-column:1/-1;margin-top:4px}summary{cursor:pointer;color:var(--link)
 .moves{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 button{font:600 17px SourceSans,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
 button:disabled{background:none;color:var(--soft);border-color:var(--line);cursor:default}button.plain{background:none;color:var(--ink)}
+button.bib{font:inherit;min-height:0;padding:6px 0;border:0;border-radius:0;background:none;color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+button.bib:hover{text-decoration-thickness:2px}li .bib{padding:0}li .act{margin-inline-end:10px}
 #verdict{font-weight:700;margin:14px 0 6px}
 #more h3{margin:26px 0 12px}
 @media(max-width:640px){.pub{grid-template-columns:minmax(0,1fr)}.thumb{max-width:260px}.stage{grid-template-columns:1fr}.half p{min-height:0}}
@@ -118,16 +159,16 @@ button:disabled{background:none;color:var(--soft);border-color:var(--line);curso
       <h3>Epistemic Reinforcement Learning for Belief Manipulation: SAT-Based Reasoning With Reward Machines</h3>
       <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
       <p class="soft">IEEE Control Systems Letters, vol. 10, 2026 <span class="tag">Journal</span></p>
-      <p>The reward can depend on what an observer believes, and a SAT solver derives those beliefs from what the observer saw. On a 7 by 7 driving grid with hidden road conditions, it reaches a 98.9% success rate, against 66.7% for the same method without beliefs.</p>
+      <p>An agent learns tasks whose reward depends on what an observer believes. A SAT solver derives those beliefs from what the observer has seen. On a 7 by 7 driving grid with hidden road conditions, the method reaches a 98.9% success rate, against 66.7% for the same method without beliefs.</p>
       <p class="links"><a href="https://doi.org/10.1109/LCSYS.2026.3709814">Paper (IEEE)</a></p>
     </div>
-    <details><summary>Try the magic trick from this paper</summary>
+    <details><summary>Interactive example: the Chop Cup task</summary>
       <div class="stage" aria-live="polite">
         <div class="half"><h3>What is true</h3><svg id="real" viewBox="0 0 500 250" role="img"></svg><p id="realText"></p></div>
         <div class="half"><h3>What the audience believes</h3><svg id="mind" viewBox="0 0 500 250" role="img"></svg><p id="mindText"></p></div>
       </div>
       <div class="moves" id="moves"></div><p id="verdict"></p>
-      <p class="soft">This is the Chop Cup, where a magnet holds a second ball inside the cup. In the paper, an agent learns the trick from reward. This version is simplified, but it finds the belief on the right in the same way, by checking which locations fit the evidence.</p>
+      <p class="soft">The Chop Cup is a magic routine in which a magnet holds a second ball inside the cup. In the paper, an agent learns the routine from reward. This version is simplified, but it derives the audience's belief in the same way, by checking which locations fit the evidence.</p>
     </details>
   </article>
 
@@ -140,7 +181,7 @@ button:disabled{background:none;color:var(--soft);border-color:var(--line);curso
       <h3>Temporal-Causal Inference for Reinforcement Learning via Automata Learning</h3>
       <p>Jan Corazza, Daniil Kaminskyi, Simon Lutz, Patrick Nossol, <b>Hadi Partovi Aria</b>, Zhe Xu, Daniel Neider</p>
       <p class="soft">IEEE Conference on Decision and Control (CDC), 2026 <span class="tag">Conference</span></p>
-      <p>Sometimes a hidden pattern of events changes how the world behaves for good. The agent learns a policy while it infers that pattern as a small automaton. In both test domains it recovers the correct one and matches a baseline that has full information.</p>
+      <p>A hidden pattern of events permanently changes the dynamics of the environment. The agent learns a policy while it infers that pattern as a finite automaton, and we prove that the inferred automaton converges almost surely to one with the same dynamics as the true cause. In both test domains it recovers the correct automaton and matches a baseline that has full information.</p>
       <p class="links"><a href="https://arxiv.org/abs/2609.07461">arXiv</a></p>
     </div>
   </article>
@@ -151,7 +192,7 @@ button:disabled{background:none;color:var(--soft);border-color:var(--line);curso
       <h3>Inferring Causal Graph Temporal Logic Formulas to Expedite Reinforcement Learning in Temporally Extended Tasks</h3>
       <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
       <p class="soft">AAAI-26 Bridge Program, 2026 <span class="tag">Bridge program</span></p>
-      <p>The agent learns a policy and a readable rule for the cause together, on networks such as genes or a power grid. The figure shows one such rule: three timed edits, then the effect.</p>
+      <p>The agent learns a policy and a causal graph temporal logic formula together, and uses the formula to shape its reward. In case studies on gene and power networks it learns faster than standard baselines. The figure shows one such formula: three timed edits, then the effect.</p>
       <p class="links"><a href="https://arxiv.org/abs/2601.02666">arXiv</a></p>
     </div>
   </article>
@@ -162,7 +203,7 @@ button:disabled{background:none;color:var(--soft);border-color:var(--line);curso
       <h3>Nash Q-Learning With Inferring Causal Signal Temporal Logic: A Study of Competitive Multi-Agent Systems</h3>
       <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
       <p class="soft">IEEE Control Systems Letters, vol. 9, 2025 <span class="tag">Journal</span></p>
-      <p>Extends the rule learning idea to agents that compete. The learned causal rules speed up convergence to an equilibrium.</p>
+      <p>This paper extends causal rule learning to agents that compete. The learned formulas speed up convergence to an equilibrium, shown on a factory assembly task and a zero-sum pursuit game.</p>
       <p class="links"><a href="https://doi.org/10.1109/LCSYS.2025.3645286">Paper (IEEE)</a></p>
     </div>
   </article>
@@ -173,7 +214,7 @@ button:disabled{background:none;color:var(--soft);border-color:var(--line);curso
       <h3>Decentralizing Multi-Agent Reinforcement Learning with Temporal Causal Information</h3>
       <p>Jan Corazza, <b>Hadi Partovi Aria</b>, Hyohun Kim, Daniel Neider, Zhe Xu</p>
       <p class="soft">ECML PKDD, 2025 <span class="tag">Conference</span></p>
-      <p>One causal fact about the environment can make it sound to train teammates separately, even when one can't see what the other did. On a two-robot task, this was about ten times more efficient than a single central controller.</p>
+      <p>Causal knowledge about the environment can make it sound to train teammates separately, even when one cannot observe what the other did. On a two-robot task, this took about a tenth of the training steps of a single central controller.</p>
       <p class="links"><a href="https://doi.org/10.1007/978-3-032-06106-5_5">Paper (Springer)</a><a href="https://arxiv.org/abs/2506.07829">arXiv</a></p>
     </div>
   </article>
@@ -185,40 +226,89 @@ button:disabled{background:none;color:var(--soft);border-color:var(--line);curso
   </div>
 </section>
 
-<style>.item{margin-bottom:22px}.item:last-child{margin:0}.item p{margin:2px 0 0}</style>
 <section id="experience">
   <h2>Experience</h2>
-  <div class="item"><h3>Graduate Research Assistant, NICE Lab, Arizona State University</h3><p class="soft">Fall 2023 to present, Tempe, AZ</p><p>Reinforcement learning with reward machines, causal temporal logic and epistemic logic, for single agents and multi-agent systems. I have also compared task allocation strategies for disaster-response robot teams.</p></div>
-  <div class="item"><h3>Research Assistant, University of Tehran</h3><p class="soft">Fall 2019 to Summer 2023, Tehran, Iran</p><p>Nonlinear energy harvesting, fuel cell life prediction with Kalman filters and LSTM networks, fault-tolerant control, and multi-objective optimization for thermal storage.</p></div>
-  <div class="item"><h3>Research Assistant, Robotic Research Laboratory, Iran University of Science and Technology</h3><p class="soft">Fall 2017 to Fall 2018, Tehran, Iran</p><p>Kinematics and development of ICaSbot, a cable-driven robot for lower-limb rehabilitation, in a team of three. I also built a two-joint robot that detects a target with a camera.</p></div>
+  <div class="row"><p class="soft">Fall 2023 to present</p><div><h3>Graduate Research Assistant, NICE Lab</h3><p>Arizona State University, Tempe, AZ</p>
+    <ul>
+      <li>Developed methods that mine causal signal temporal logic formulas from experience and use them to guide reinforcement learning, for single agents, teams and competing agents (NeuS 2025, ACC 2026, IEEE L-CSS 2025).</li>
+      <li>Integrated SAT-based epistemic inference with reward machines; contributed the convergence proof and built the case studies (IEEE L-CSS 2026).</li>
+      <li>Combined causal dynamics learning with reward machine inference, which improved sample efficiency over reward machine and hierarchical baselines (ICCCR 2025, ACC 2025).</li>
+      <li>Worked with TU Dortmund on temporal causal knowledge in reinforcement learning (CLeaR 2024, ECML PKDD 2025, CDC 2026).</li>
+      <li>Compared task allocation strategies for disaster-response robot teams.</li>
+    </ul></div></div>
+  <div class="row"><p class="soft">Fall 2019 to Summer 2023</p><div><h3>Research Assistant, School of Mechanical Engineering</h3><p>University of Tehran, Iran</p>
+    <ul>
+      <li>Analyzed and designed nonlinear energy harvesters for low-frequency vibration (MSc thesis, one journal and one conference paper).</li>
+      <li>Estimated the remaining useful life of PEM fuel cells with extended Kalman filters and LSTM networks.</li>
+      <li>Designed an LQR-based fault-tolerant controller (EMES 2021).</li>
+      <li>Optimized thermal energy storage with NSGA-II and neural network surrogates (Scientific Reports 2023, Journal of Energy Storage 2022).</li>
+    </ul></div></div>
+  <div class="row"><p class="soft">Fall 2017 to Fall 2018</p><div><h3>Research Assistant, Robotic Research Laboratory</h3><p>Iran University of Science and Technology, Tehran, Iran</p>
+    <ul>
+      <li>Worked in a team of three on the kinematics and development of ICaSbot, a cable-driven robot for lower-limb rehabilitation (International Journal of Advanced Robotic Systems, 2023).</li>
+      <li>Designed and built a two-joint robot that detects a target with a camera.</li>
+    </ul></div></div>
+</section>
+<section id="skills">
+  <h2>Technical skills</h2>
+  <dl style="margin:0">
+    <div class="row"><dt>Programming</dt><dd>Python, C++, MATLAB</dd></div>
+    <div class="row"><dt>Machine learning</dt><dd>PyTorch, Keras, scikit-learn, NumPy, pandas</dd></div>
+    <div class="row"><dt>Reinforcement learning</dt><dd>Gymnasium, Stable-Baselines3, MuJoCo; tabular and deep Q-learning, hierarchical and multi-agent methods</dd></div>
+    <div class="row"><dt>Formal methods</dt><dd>Reward machines, signal temporal logic, epistemic logic, SAT solving</dd></div>
+    <div class="row"><dt>Estimation and control</dt><dd>Kalman filtering, LQR, fault-tolerant control, Bayesian and multi-objective optimization</dd></div>
+    <div class="row"><dt>Tools</dt><dd>Linux, Git, LaTeX</dd></div>
+  </dl>
 </section>
 <section id="education">
   <h2>Education</h2>
-  <div class="item"><h3>PhD in Mechanical Engineering, Arizona State University</h3><p class="soft">2023 to present, expected 2028</p><p>Advisor: Zhe Xu. Fulton Fellowship, 2023.</p></div>
-  <div class="item"><h3>MSc in Applied Mechanics, University of Tehran</h3><p class="soft">2018 to 2021</p><p>Thesis: Analysis and Design of Energy Harvesting Devices with Low-Frequency Sources. Advisors: Arash Bahrami and Ali Sadighi.</p></div>
-  <div class="item"><h3>BSc in Mechanical Engineering, Iran University of Science and Technology</h3><p class="soft">2014 to 2018</p><p>Ranked 8th in the department (top 10%). Thesis on a bipedal robot. Advisor: Moharam Habibnejad Korayem.</p></div>
+  <div class="row"><p class="soft">2023 to present</p><div><h3>PhD in Mechanical Engineering</h3><p>Arizona State University. GPA 4.00/4.00. Fulton Fellowship, 2023. Expected graduation 2028. Advisor: Zhe Xu.</p></div></div>
+  <div class="row"><p class="soft">2018 to 2021</p><div><h3>MSc in Applied Mechanics</h3><p>University of Tehran. Thesis: Analysis and Design of Energy Harvesting Devices with Low-Frequency Sources. Advisors: Arash Bahrami and Ali Sadighi.</p></div></div>
+  <div class="row"><p class="soft">2014 to 2018</p><div><h3>BSc in Mechanical Engineering</h3><p>Iran University of Science and Technology. Ranked 8th in the department (top 10%). Thesis on a bipedal robot. Advisor: Moharam Habibnejad Korayem.</p></div></div>
 </section>
 <section id="teaching">
-  <h2>Teaching assistant</h2>
+  <h2>Teaching assistantships</h2>
   <ul><li>Advanced Vibrations, University of Tehran, Fall 2021</li><li>Automatic Control, Iran University of Science and Technology, Spring 2020</li><li>Dynamics and Vibrations Laboratory, University of Tehran, Fall 2018</li><li>Dynamics, Iran University of Science and Technology, Fall 2016</li></ul>
 </section>
 <section id="service">
-  <h2>Service</h2>
+  <h2>Professional service</h2>
   <ul><li>Conference reviewer: AAAI 2026 and 2027, CDC 2026, ACC 2025 and 2026</li><li>Journal reviewer: IEEE Control Systems Letters, IEEE Transactions on Automatic Control</li></ul>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="margin:0">For internships, research positions or collaboration, please write to <a href="mailto:h.p.aria96@gmail.com">h.p.aria96@gmail.com</a>. My <a href="Hadi_Partovi_Aria_CV.pdf" download>CV</a> has the full record.</p>
 </section>
 </main>
 <footer class="wrap soft" style="padding-block:20px 40px">Last updated December 2026</footer>
 
+<div id="copied" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
 <script src="papers.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
+const codeLink=p=>{
+  const a=document.createElement('a');a.href=p.code;a.textContent='Code (GitHub)';a.setAttribute('aria-label','Code on GitHub for '+p.title);return a;
+};
+const bibButton=p=>{
+  const b=document.createElement('button');b.className='bib';b.textContent='BibTeX';b.setAttribute('aria-label','Copy BibTeX for '+p.title);
+  b.onclick=async()=>{
+    try{await navigator.clipboard.writeText(p.bib);b.textContent='Copied'}catch{b.textContent='Copy failed'}
+    $('copied').textContent=b.textContent;setTimeout(()=>{b.textContent='BibTeX';$('copied').textContent=''},2000);
+  };
+  return b;
+};
+const actions=p=>[p.code&&codeLink(p),p.bib&&bibButton(p)].filter(Boolean);
 for(const p of PAPERS){
-  if(p.selected)continue;
+  if(p.selected){
+    const card=[...document.querySelectorAll('.pub')].find(c=>c.querySelector('h3').textContent===p.title);
+    if(card)card.querySelector('.links').append(...actions(p));
+    continue;
+  }
   const li=document.createElement('li');
   p.authors.split(', ').forEach((n,i)=>{if(i)li.append(', ');if(n==='me'){const b=document.createElement('b');b.textContent='H. Partovi Aria';li.append(b)}else li.append(n)});
   const t=document.createElement(p.link?'a':'span');if(p.link)t.href=p.link;t.textContent=p.title;
   li.append('. ',t,'. '+p.venue+(p.venue.includes(p.year)?'':', '+p.year)+(p.note?' ('+p.note+')':'')+'.');
+  for(const el of actions(p)){el.classList.add('act');li.append(' ',el)}
   $(p.group).append(li);
 }
 // The trick. The audience knows one ball exists, in exactly one place. A belief is whatever holds in every place that fits the evidence.
