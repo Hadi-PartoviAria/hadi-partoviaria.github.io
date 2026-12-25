@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hadi Partovi Aria</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hadi Partovi Aria is a PhD student at Arizona State University. He works on reinforcement learning agents that reason with logic about beliefs and causes.">
+<meta property="og:title" content="Hadi Partovi Aria">
+<meta property="og:description" content="Reinforcement learning agents that reason with logic about beliefs and causes.">
+<style>
+@font-face{font-family:Schibsted;src:url(schibsted.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:SourceSans;src:url(source-sans.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#13152b);--ink:light-dark(#15183a,#eceefb);--soft:light-dark(#50557c,#b3b8dc);--line:light-dark(#d9dbec,#343960);--true:light-dark(#e9e7fb,#2b2c55);--cobalt:#2440c8;--link:light-dark(#2440c8,#a5b4ff);--red:light-dark(#dc2f3c,#ff5c66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 SourceSans,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Schibsted,"Segoe UI",sans-serif;line-height:1.2;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5vw,42px)}h2{font-size:27px;margin-bottom:16px}h3{font-size:19px}
+p{margin:0 0 14px}ul{margin:0;padding-inline-start:22px}li{margin-bottom:8px}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:900px;margin:auto;padding-inline:24px}
+section{padding-block:36px;border-bottom:1px solid var(--line)}section:last-of-type{border:0}
+.soft{color:var(--soft)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hello{display:flex;gap:32px;align-items:center;padding-block:44px 32px}
+.photo{width:200px;height:200px;object-fit:cover;border-radius:12px;flex:none}
+.hello p{margin:6px 0 0}
+.reach{display:flex;flex-wrap:wrap;gap:0 20px}.reach a{padding:8px 0}
+.topics{color:var(--soft)}
+.hello .open{background:var(--true);padding:12px 16px;border-radius:6px;margin-top:16px}
+nav{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:4px 22px;overflow-x:auto}
+nav a{padding:12px 0;text-decoration:none;flex:none}nav a:hover{text-decoration:underline}
+@media(max-width:640px){.hello{flex-direction:column;align-items:flex-start}.photo{width:150px;height:150px}}
+</style>
+<header class="wrap hello">
+  <img class="photo" src="photo.jpg" width="200" height="200" alt="Hadi Partovi Aria">
+  <div>
+    <h1>Hadi Partovi Aria</h1>
+    <p>PhD student in mechanical engineering, Arizona State University</p>
+    <p>Neuro-symbolic Intelligent Cyber-physical systEms (NICE) Lab, advised by <a href="https://sites.google.com/site/zhexudavid00710/research">Zhe Xu</a></p>
+    <div class="reach">
+      <a href="mailto:h.p.aria96@gmail.com">h.p.aria96@gmail.com</a>
+      <a href="Hadi_Partovi_Aria_CV.pdf" download>Download CV</a>
+      <a href="https://scholar.google.com/citations?user=VF0dF1YAAAAJ">Google Scholar</a>
+      <a href="https://github.com/Hadi-PartoviAria">GitHub</a>
+      <a href="https://www.linkedin.com/in/hadi-partovi-aria-912858162/">LinkedIn</a>
+    </div>
+    <p class="topics">Reinforcement learning, reward machines, epistemic logic, temporal logic, causal inference, multi-agent systems</p>
+    <p class="open"><b>Open to research internships now</b>, and to postdoc and industry research roles from 2028, when I expect to graduate.</p>
+  </div>
+</header>
+<nav aria-label="Sections"><div class="wrap"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#teaching">Teaching</a><a href="#service">Service</a><a href="Hadi_Partovi_Aria_CV.pdf" download>CV</a></div></nav>
+
+<main class="wrap">
+<section id="about">
+  <h2>About</h2>
+  <p>I am a PhD student at Arizona State University, working with Zhe Xu in the NICE Lab. I build reinforcement learning agents that reason with logic: about what others believe, and about which earlier events caused a reward.</p>
+  <ul>
+    <li><b>Beliefs.</b> In BEQRM (IEEE L-CSS 2026), an agent acts on what an observer believes. A SAT solver derives those beliefs from what the observer saw.</li>
+    <li><b>Causes.</b> A family of methods learns a policy together with a readable temporal logic rule for what causes the reward (NeuS 2025, ACC 2026, L-CSS 2025, AAAI-26 Bridge).</li>
+    <li><b>Teams.</b> Work with TU Dortmund uses causal knowledge to train agents separately and still guarantee the joint task (ECML PKDD 2025).</li>
+  </ul>
+  <p style="margin:14px 0 0">I came to this from mechanics and control. Before my PhD I worked on fuel cell prognostics, vibration energy harvesting, and a cable-driven rehabilitation robot for patients with cerebral palsy.</p>
+</section>
+
+<style>
+.news{list-style:none;padding:0}.news li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;margin-bottom:10px}
+@media(max-width:560px){.news li{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section id="news">
+  <h2>News</h2>
+  <ul class="news">
+    <li><b>Dec 2026</b><span>Our paper on inferring temporal causes through automata learning is in the CDC 2026 program in Honolulu.</span></li>
+    <li><b>Nov 2026</b><span>"From Answers to Rules" is on the website of the CoRL 2026 workshop Do Robots Need World Models?</span></li>
+    <li><b>Jul 2026</b><span>Our paper on belief manipulation with reward machines is published in IEEE Control Systems Letters.</span></li>
+    <li><b>May 2026</b><span>Our paper on mining causal rules for teams of agents is in the ACC 2026 program in New Orleans.</span></li>
+    <li><b>Jan 2026</b><span>Our AAAI-26 Bridge paper on causal rules for networks is on arXiv.</span></li>
+    <li><b>Fall 2023</b><span>I joined Arizona State University with a Fulton Fellowship.</span></li>
+  </ul>
+</section>
+
+<style>
+.pub{display:grid;grid-template-columns:190px minmax(0,1fr);gap:8px 26px;padding-block:22px;border-top:1px solid var(--line);align-items:start}
+.pub:first-of-type{border:0;padding-top:4px}
+.pub p{margin:4px 0 0}.pub h3{line-height:1.3}
+.tag{display:inline-block;background:var(--true);border-radius:4px;padding:1px 9px;font-size:15px;margin-inline-start:6px}
+.links{display:flex;flex-wrap:wrap;gap:0 18px}.links a{padding:6px 0}
+.thumb{background:var(--true);border-radius:6px;overflow:hidden;height:128px;display:flex;align-items:center;justify-content:center}
+.thumb svg{width:100%;height:100%;display:block}
+.two{display:grid;grid-template-columns:1fr 1fr}.two>*{height:128px;padding:8px}.two>:last-child{background:var(--cobalt)}
+svg text{font:600 17px SourceSans,sans-serif}
+.team text{fill:var(--ink)}
+details{grid-column:1/-1;margin-top:4px}summary{cursor:pointer;color:var(--link);padding:8px 0;font-weight:600}
+.stage{display:grid;grid-template-columns:1fr 1fr}
+.half{padding:18px 22px;background:var(--true)}.half:last-child{background:var(--cobalt);color:#fff}
+.half svg{display:block;width:100%;height:auto}.half p{min-height:4.7em}
+.moves{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+button{font:600 17px SourceSans,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+button:disabled{background:none;color:var(--soft);border-color:var(--line);cursor:default}button.plain{background:none;color:var(--ink)}
+#verdict{font-weight:700;margin:14px 0 6px}
+#more h3{margin:26px 0 12px}
+@media(max-width:640px){.pub{grid-template-columns:minmax(0,1fr)}.thumb{max-width:260px}.stage{grid-template-columns:1fr}.half p{min-height:0}}
+</style>
+<section id="publications">
+  <h2>Selected publications</h2>
+
+  <article class="pub">
+    <div class="thumb two" role="img" aria-label="Left, the real cup with a hidden ball at the top. Right, what the audience believes: the ball at the bottom."><svg id="t1" viewBox="130 74 140 156"></svg><svg id="t2" viewBox="130 74 140 156"></svg></div>
+    <div>
+      <h3>Epistemic Reinforcement Learning for Belief Manipulation: SAT-Based Reasoning With Reward Machines</h3>
+      <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
+      <p class="soft">IEEE Control Systems Letters, vol. 10, 2026 <span class="tag">Journal</span></p>
+      <p>The reward can depend on what an observer believes, and a SAT solver derives those beliefs from what the observer saw. On a 7 by 7 driving grid with hidden road conditions, it reaches a 98.9% success rate, against 66.7% for the same method without beliefs.</p>
+      <p class="links"><a href="https://doi.org/10.1109/LCSYS.2026.3709814">Paper (IEEE)</a></p>
+    </div>
+    <details><summary>Try the magic trick from this paper</summary>
+      <div class="stage" aria-live="polite">
+        <div class="half"><h3>What is true</h3><svg id="real" viewBox="0 0 500 250" role="img"></svg><p id="realText"></p></div>
+        <div class="half"><h3>What the audience believes</h3><svg id="mind" viewBox="0 0 500 250" role="img"></svg><p id="mindText"></p></div>
+      </div>
+      <div class="moves" id="moves"></div><p id="verdict"></p>
+      <p class="soft">This is the Chop Cup, where a magnet holds a second ball inside the cup. In the paper, an agent learns the trick from reward. This version is simplified, but it finds the belief on the right in the same way, by checking which locations fit the evidence.</p>
+    </details>
+  </article>
+
+  <article class="pub">
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="An automaton: two states before the change, one after">
+      <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+      <g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M52 72H78" marker-end="url(#b)"/><path d="M114 72H138" marker-end="url(#b)"/><path d="M24 56q-6-28 10-28t10 27" marker-end="url(#b)"/><path d="M146 56q-6-28 10-28t10 27" marker-end="url(#b)"/><circle cx="34" cy="72" r="17" fill="var(--bg)"/><circle cx="96" cy="72" r="17" fill="var(--bg)"/></g>
+      <circle cx="156" cy="72" r="17" fill="#dc2f3c"/><path d="M126 14V116" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 5"/></svg></div>
+    <div>
+      <h3>Temporal-Causal Inference for Reinforcement Learning via Automata Learning</h3>
+      <p>Jan Corazza, Daniil Kaminskyi, Simon Lutz, Patrick Nossol, <b>Hadi Partovi Aria</b>, Zhe Xu, Daniel Neider</p>
+      <p class="soft">IEEE Conference on Decision and Control (CDC), 2026 <span class="tag">Conference</span></p>
+      <p>Sometimes a hidden pattern of events changes how the world behaves for good. The agent learns a policy while it infers that pattern as a small automaton. In both test domains it recovers the correct one and matches a baseline that has full information.</p>
+      <p class="links"><a href="https://arxiv.org/abs/2609.07461">arXiv</a></p>
+    </div>
+  </article>
+
+  <article class="pub">
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Three timed causes followed by an effect"><path d="M20 12V112M50 12V112M80 12V112M110 12V112M140 12V112M170 12V112" stroke="var(--line)" stroke-width="1.5"/><path d="M20 18h30v18h-30zM50 44h30v18h-30zM80 70h30v18h-30z" fill="var(--cobalt)"/><path d="M140 96h30v18h-30z" fill="#dc2f3c"/></svg></div>
+    <div>
+      <h3>Inferring Causal Graph Temporal Logic Formulas to Expedite Reinforcement Learning in Temporally Extended Tasks</h3>
+      <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
+      <p class="soft">AAAI-26 Bridge Program, 2026 <span class="tag">Bridge program</span></p>
+      <p>The agent learns a policy and a readable rule for the cause together, on networks such as genes or a power grid. The figure shows one such rule: three timed edits, then the effect.</p>
+      <p class="links"><a href="https://arxiv.org/abs/2601.02666">arXiv</a></p>
+    </div>
+  </article>
+
+  <article class="pub">
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Two agents heading for the same cell in a grid"><path d="M35 4V124M65 4V124M95 4V124M125 4V124M155 4V124M5 19H185M5 49H185M5 79H185M5 109H185" stroke="var(--soft)" stroke-opacity=".35" stroke-width="1.5"/><rect x="82" y="51" width="26" height="26" fill="var(--ink)"/><circle cx="50" cy="94" r="11" fill="var(--cobalt)"/><circle cx="140" cy="34" r="11" fill="#dc2f3c"/><g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M50 80V64H76" marker-end="url(#b)"/><path d="M140 48V64H114" marker-end="url(#b)"/></g></svg></div>
+    <div>
+      <h3>Nash Q-Learning With Inferring Causal Signal Temporal Logic: A Study of Competitive Multi-Agent Systems</h3>
+      <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
+      <p class="soft">IEEE Control Systems Letters, vol. 9, 2025 <span class="tag">Journal</span></p>
+      <p>Extends the rule learning idea to agents that compete. The learned causal rules speed up convergence to an equilibrium.</p>
+      <p class="links"><a href="https://doi.org/10.1109/LCSYS.2025.3645286">Paper (IEEE)</a></p>
+    </div>
+  </article>
+
+  <article class="pub">
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Two robots on either side of a wall, each following its own path and meeting only at a door"><path d="M95 6V46M95 82V122" stroke="var(--ink)" stroke-width="5"/><path d="M95 46V82" stroke="#dc2f3c" stroke-width="5" stroke-dasharray="5 4"/><g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M34 82V36H64V64H82" marker-end="url(#b)"/><path d="M106 64H154V88" marker-end="url(#b)"/></g><circle cx="34" cy="92" r="12" fill="var(--cobalt)"/><circle cx="122" cy="64" r="12" fill="var(--cobalt)"/><rect x="142" y="92" width="24" height="24" fill="var(--ink)"/></svg></div>
+    <div>
+      <h3>Decentralizing Multi-Agent Reinforcement Learning with Temporal Causal Information</h3>
+      <p>Jan Corazza, <b>Hadi Partovi Aria</b>, Hyohun Kim, Daniel Neider, Zhe Xu</p>
+      <p class="soft">ECML PKDD, 2025 <span class="tag">Conference</span></p>
+      <p>One causal fact about the environment can make it sound to train teammates separately, even when one can't see what the other did. On a two-robot task, this was about ten times more efficient than a single central controller.</p>
+      <p class="links"><a href="https://doi.org/10.1007/978-3-032-06106-5_5">Paper (Springer)</a><a href="https://arxiv.org/abs/2506.07829">arXiv</a></p>
+    </div>
+  </article>
+
+  <div id="more">
+    <h3>More publications</h3><ul id="rl"></ul>
+    <h3>Earlier work in mechanical engineering</h3><ul id="me"></ul>
+    <p>These are also on <a href="https://scholar.google.com/citations?user=VF0dF1YAAAAJ">Google Scholar</a>.</p>
+  </div>
+</section>
+
+<style>.item{margin-bottom:22px}.item:last-child{margin:0}.item p{margin:2px 0 0}</style>
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="item"><h3>Graduate Research Assistant, NICE Lab, Arizona State University</h3><p class="soft">Fall 2023 to present, Tempe, AZ</p><p>Reinforcement learning with reward machines, causal temporal logic and epistemic logic, for single agents and multi-agent systems. I have also compared task allocation strategies for disaster-response robot teams.</p></div>
+  <div class="item"><h3>Research Assistant, University of Tehran</h3><p class="soft">Fall 2019 to Summer 2023, Tehran, Iran</p><p>Nonlinear energy harvesting, fuel cell life prediction with Kalman filters and LSTM networks, fault-tolerant control, and multi-objective optimization for thermal storage.</p></div>
+  <div class="item"><h3>Research Assistant, Robotic Research Laboratory, Iran University of Science and Technology</h3><p class="soft">Fall 2017 to Fall 2018, Tehran, Iran</p><p>Kinematics and development of ICaSbot, a cable-driven robot for lower-limb rehabilitation, in a team of three. I also built a two-joint robot that detects a target with a camera.</p></div>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <div class="item"><h3>PhD in Mechanical Engineering, Arizona State University</h3><p class="soft">2023 to present, expected 2028</p><p>Advisor: Zhe Xu. Fulton Fellowship, 2023.</p></div>
+  <div class="item"><h3>MSc in Applied Mechanics, University of Tehran</h3><p class="soft">2018 to 2021</p><p>Thesis: Analysis and Design of Energy Harvesting Devices with Low-Frequency Sources. Advisors: Arash Bahrami and Ali Sadighi.</p></div>
+  <div class="item"><h3>BSc in Mechanical Engineering, Iran University of Science and Technology</h3><p class="soft">2014 to 2018</p><p>Ranked 8th in the department (top 10%). Thesis on a bipedal robot. Advisor: Moharam Habibnejad Korayem.</p></div>
+</section>
+<section id="teaching">
+  <h2>Teaching assistant</h2>
+  <ul><li>Advanced Vibrations, University of Tehran, Fall 2021</li><li>Automatic Control, Iran University of Science and Technology, Spring 2020</li><li>Dynamics and Vibrations Laboratory, University of Tehran, Fall 2018</li><li>Dynamics, Iran University of Science and Technology, Fall 2016</li></ul>
+</section>
+<section id="service">
+  <h2>Service</h2>
+  <ul><li>Conference reviewer: AAAI 2026 and 2027, CDC 2026, ACC 2025 and 2026</li><li>Journal reviewer: IEEE Control Systems Letters, IEEE Transactions on Automatic Control</li></ul>
+</section>
+</main>
+<footer class="wrap soft" style="padding-block:20px 40px">Last updated December 2026</footer>
+
+<script src="papers.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+for(const p of PAPERS){
+  if(p.selected)continue;
+  const li=document.createElement('li');
+  p.authors.split(', ').forEach((n,i)=>{if(i)li.append(', ');if(n==='me'){const b=document.createElement('b');b.textContent='H. Partovi Aria';li.append(b)}else li.append(n)});
+  const t=document.createElement(p.link?'a':'span');if(p.link)t.href=p.link;t.textContent=p.title;
+  li.append('. ',t,'. '+p.venue+(p.venue.includes(p.year)?'':', '+p.year)+(p.note?' ('+p.note+')':'')+'.');
+  $(p.group).append(li);
+}
+// The trick. The audience knows one ball exists, in exactly one place. A belief is whatever holds in every place that fits the evidence.
+const PLACES=['table','cup','hand'],AT={table:'on the table',cup:'in the cup',hand:'in the hand'};
+const believes=saw=>{const fit=PLACES.filter(w=>PLACES.every(q=>!(q in saw)||saw[q]===(w===q)));return fit.length===1?fit[0]:null};
+const START={ball:'table',lifted:false,open:false,saw:{table:true}};
+let s={ball:'hand',lifted:false,open:false,saw:{table:false,hand:false}};
+const MOVES=[
+  ['Cover the ball',()=>s.ball==='table',()=>({...s,ball:'cup',saw:{table:false,hand:false}})],
+  ['Palm it in secret',()=>s.ball==='cup',()=>({...s,ball:'hand'})],
+  ['Open the hand',()=>s.ball==='hand'&&!s.open&&!s.lifted,()=>({...s,open:true,saw:{hand:true}})],
+  ['Lift the cup',()=>s.ball==='hand'&&!s.lifted,()=>({...s,lifted:true,open:false,saw:{cup:true}})],
+  ['Start over',()=>true,()=>START]
+];
+const ball=(x,y,r=19)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#e8323f"/><path d="M${x-r*.55} ${y-r*.35}q${r*.55} ${-r*.5} ${r*1.1} 0M${x-r*.8} ${y+r*.2}q${r*.8} ${-r*.55} ${r*1.6} 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/>`;
+function scene(at,dark,truth){
+  const c=dark?'#fff':'var(--ink)',cupY=s.lifted?-46:0,see=truth?.16:.4,skin=dark?'#c9d2ff':'#b9b2ee',sleeve=dark?'#101c66':'#15183a';
+  let g=`<path d="M0 226H500" stroke="${c}" stroke-width="3"/>`;
+  if(at==='table')g+=ball(58,205);
+  if(at==='cup')g+=ball(200,205);
+  if(truth&&s.lifted)g+=ball(200,205);
+  if(truth&&!s.lifted)g+=ball(200,112,15);
+  g+=`<g transform="translate(0 ${cupY})"><path d="M150 223L166 92Q167 84 175 84H225Q233 84 234 92L250 223Z" fill="${dark?'#8fa0ff':'#15183a'}" fill-opacity="${see}" stroke="${c}" stroke-width="3" stroke-linejoin="round"/><path d="M147 214H253" stroke="${c}" stroke-width="5"/></g>`;
+  if(truth&&!s.lifted)g+=`<path d="M218 108L268 74" stroke="${c}" stroke-width="1.5"/><text x="272" y="72" fill="${c}">hidden ball</text>`;
+  g+=`<rect x="444" y="112" width="60" height="70" fill="${sleeve}" ${dark?'stroke="#fff" stroke-width="2"':''}/>`;
+  if(s.open)g+=`<path d="M448 170H352q-11 0-11-11t11-11H398L390 122q-3-11 7-13t14 8l12 22H448Z" fill="${skin}" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"/>`+(at==='hand'?ball(364,129):'');
+  else g+=(at==='hand'?ball(410,147,17):'')+`<g fill="${skin}" fill-opacity="${truth&&at==='hand'?.35:1}" stroke="${c}" stroke-width="2.5"><path d="M448 114H400q-8 0-8 8V172q0 8 8 8H448Z"/>`+[0,1,2,3].map(i=>`<rect x="374" y="${112+i*17.5}" width="42" height="17" rx="8.5"/>`).join('')+'</g>';
+  return g;
+}
+const list=a=>a.join(' or ');
+$('t1').innerHTML=scene('hand',false,true);$('t2').innerHTML=scene('cup',true,false);
+function draw(){
+  const b=believes(s.saw),no=PLACES.filter(p=>s.saw[p]===false),yes=PLACES.find(p=>s.saw[p]);
+  $('real').innerHTML=scene(s.ball,false,true);$('mind').innerHTML=scene(b,true,false);
+  $('real').setAttribute('aria-label','The ball is '+AT[s.ball]);$('mind').setAttribute('aria-label','The audience thinks the ball is '+AT[b]);
+  $('realText').textContent=s.lifted?'The ball is still in the hand. What the audience sees is the hidden ball.':`The ball is ${AT[s.ball]}.`;
+  $('mindText').textContent=yes?`They see a ball ${AT[yes]}, and they know of only one.`:`They saw that it is not ${list(no.map(p=>AT[p]))}. It must be somewhere, so it is ${AT[b]}.`;
+  $('verdict').textContent=b===s.ball?'The audience is right.':'The audience is wrong, and its reasoning is sound.';
+  [...$('moves').children].forEach((el,i)=>el.disabled=!MOVES[i][1]());
+}
+MOVES.forEach(([label,,go],i)=>{const el=document.createElement('button');el.textContent=label;if(i===4)el.className='plain';el.onclick=()=>{s=go();draw()};$('moves').append(el)});
+draw();
+}
+</script>
+</body>
+</html>
