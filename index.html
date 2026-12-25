@@ -75,6 +75,7 @@ section{padding-block:36px;border-bottom:1px solid var(--line)}section:last-of-t
 .hello .open{background:var(--true);padding:12px 16px;border-radius:6px;margin-top:16px}
 nav{position:sticky;top:0;background:var(--bg);border-block:1px solid var(--line);z-index:2}
 nav .wrap{display:flex;align-items:center;gap:16px}
+nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--link)}
 .menu{display:flex;gap:4px 22px;overflow-x:auto;flex:1}
 nav #theme{flex:none;width:44px;min-height:44px;padding:0;border:0;background:none;color:var(--ink);display:grid;place-items:center}nav #theme:hover{color:var(--link)}nav #theme[hidden]{display:none}
 nav a{padding:12px 0;text-decoration:none;flex:none}nav a:hover{text-decoration:underline}
@@ -152,6 +153,24 @@ button.bib:hover{text-decoration-thickness:2px}li .bib{padding:0}li .act{margin-
 #verdict{font-weight:700;margin:14px 0 6px}
 #more h3{margin:26px 0 12px}
 @media(max-width:640px){.pub{grid-template-columns:minmax(0,1fr)}.thumb{max-width:260px}.stage{grid-template-columns:1fr}.half p{min-height:0}}
+/* Motion. Each figure ends in its normal state, so it reads the same with motion turned off. */
+.wait{opacity:0;transform:translateY(18px)}.show{transition:opacity .4s ease-out,transform .5s ease-out}
+@media print{.wait{opacity:1;transform:none}}
+.play .token{animation:token 2.2s ease-in-out both}.play .end{transform-box:fill-box;transform-origin:center;animation:arrive 2.6s ease-out both}
+@keyframes token{0%{opacity:1;transform:none}15%{transform:none}42%,55%{transform:translateX(62px)}88%{opacity:1;transform:translateX(122px)}100%{opacity:0;transform:translateX(122px)}}
+@keyframes arrive{0%,70%{opacity:.15;transform:scale(.7)}85%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:none}}
+.play .step{transform-box:fill-box;transform-origin:left;animation:grow .45s ease-out both}
+.play .step:nth-of-type(3){animation-delay:.5s}.play .step:nth-of-type(4){animation-delay:1s}.play .step:nth-of-type(5){animation-delay:1.9s}
+@keyframes grow{from{transform:scaleX(0)}}
+.play .left{animation:left 3s ease-in-out both}.play .right{animation:right 3s ease-in-out both}
+@keyframes left{0%,8%,100%{transform:none}28%,80%{transform:translateY(-30px)}42%,62%{transform:translate(19px,-30px)}}
+@keyframes right{0%,8%,100%{transform:none}28%,80%{transform:translateY(30px)}42%,62%{transform:translate(-19px,30px)}}
+.play .first{animation:first 4s linear both}.play .second{animation:second 4s linear both}.play .door{animation:door 4s linear both}
+@keyframes first{0%,4%{transform:none}18%{transform:translateY(-56px)}26%{transform:translate(30px,-56px)}34%{transform:translate(30px,-28px)}41%,80%{opacity:1;transform:translate(46px,-28px)}88%{opacity:0;transform:translate(46px,-28px)}89%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+@keyframes second{0%,50%{transform:none}62%{transform:translateX(32px)}72%,80%{opacity:1;transform:translate(32px,28px)}88%{opacity:0;transform:translate(32px,28px)}89%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+@keyframes door{0%,41%{opacity:1}48%,76%{opacity:.15}88%,100%{opacity:1}}
+.play #t1>circle,.play #t1>circle+path{animation:rise 1.8s cubic-bezier(.5,0,.2,1) both}
+@keyframes rise{0%,35%{transform:translateY(93px)}100%{transform:none}}
 </style>
 <section id="publications">
   <h2>Selected publications</h2>
@@ -179,7 +198,7 @@ button.bib:hover{text-decoration-thickness:2px}li .bib{padding:0}li .act{margin-
     <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="An automaton: two states before the change, one after">
       <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
       <g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M52 72H78" marker-end="url(#b)"/><path d="M114 72H138" marker-end="url(#b)"/><path d="M24 56q-6-28 10-28t10 27" marker-end="url(#b)"/><path d="M146 56q-6-28 10-28t10 27" marker-end="url(#b)"/><circle cx="34" cy="72" r="17" fill="var(--bg)"/><circle cx="96" cy="72" r="17" fill="var(--bg)"/></g>
-      <circle cx="156" cy="72" r="17" fill="var(--red)"/><path d="M126 14V116" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 5"/></svg></div>
+      <circle class="end" cx="156" cy="72" r="17" fill="var(--red)"/><circle class="token" cx="34" cy="72" r="7" fill="var(--fig)" opacity="0"/><path d="M126 14V116" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 5"/></svg></div>
     <div>
       <h3>Temporal-Causal Inference for Reinforcement Learning via Automata Learning</h3>
       <p>Jan Corazza, Daniil Kaminskyi, Simon Lutz, Patrick Nossol, <b>Hadi Partovi Aria</b>, Zhe Xu, Daniel Neider</p>
@@ -190,7 +209,7 @@ button.bib:hover{text-decoration-thickness:2px}li .bib{padding:0}li .act{margin-
   </article>
 
   <article class="pub">
-    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Three timed causes followed by an effect"><path d="M20 12V112M50 12V112M80 12V112M110 12V112M140 12V112M170 12V112" stroke="var(--line)" stroke-width="1.5"/><path d="M20 18h30v18h-30zM50 44h30v18h-30zM80 70h30v18h-30z" fill="var(--fig)"/><path d="M140 96h30v18h-30z" fill="var(--red)"/></svg></div>
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Three timed causes followed by an effect"><path d="M20 12V112M50 12V112M80 12V112M110 12V112M140 12V112M170 12V112" stroke="var(--line)" stroke-width="1.5"/><path class="step" d="M20 18h30v18h-30z" fill="var(--fig)"/><path class="step" d="M50 44h30v18h-30z" fill="var(--fig)"/><path class="step" d="M80 70h30v18h-30z" fill="var(--fig)"/><path class="step" d="M140 96h30v18h-30z" fill="var(--red)"/></svg></div>
     <div>
       <h3>Inferring Causal Graph Temporal Logic Formulas to Expedite Reinforcement Learning in Temporally Extended Tasks</h3>
       <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
@@ -201,7 +220,7 @@ button.bib:hover{text-decoration-thickness:2px}li .bib{padding:0}li .act{margin-
   </article>
 
   <article class="pub">
-    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Two agents heading for the same cell in a grid"><path d="M35 4V124M65 4V124M95 4V124M125 4V124M155 4V124M5 19H185M5 49H185M5 79H185M5 109H185" stroke="var(--soft)" stroke-opacity=".35" stroke-width="1.5"/><rect x="82" y="51" width="26" height="26" fill="var(--ink)"/><circle cx="50" cy="94" r="11" fill="var(--fig)"/><circle cx="140" cy="34" r="11" fill="var(--red)"/><g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M50 80V64H76" marker-end="url(#b)"/><path d="M140 48V64H114" marker-end="url(#b)"/></g></svg></div>
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Two agents heading for the same cell in a grid"><path d="M35 4V124M65 4V124M95 4V124M125 4V124M155 4V124M5 19H185M5 49H185M5 79H185M5 109H185" stroke="var(--soft)" stroke-opacity=".35" stroke-width="1.5"/><rect x="82" y="51" width="26" height="26" fill="var(--ink)"/><circle class="left" cx="50" cy="94" r="11" fill="var(--fig)"/><circle class="right" cx="140" cy="34" r="11" fill="var(--red)"/><g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M50 80V64H76" marker-end="url(#b)"/><path d="M140 48V64H114" marker-end="url(#b)"/></g></svg></div>
     <div>
       <h3>Nash Q-Learning With Inferring Causal Signal Temporal Logic: A Study of Competitive Multi-Agent Systems</h3>
       <p><b>Hadi Partovi Aria</b>, Zhe Xu</p>
@@ -212,7 +231,7 @@ button.bib:hover{text-decoration-thickness:2px}li .bib{padding:0}li .act{margin-
   </article>
 
   <article class="pub">
-    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Two robots on either side of a wall, each following its own path and meeting only at a door"><path d="M95 6V46M95 82V122" stroke="var(--ink)" stroke-width="5"/><path d="M95 46V82" stroke="var(--red)" stroke-width="5" stroke-dasharray="5 4"/><g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M34 82V36H64V64H82" marker-end="url(#b)"/><path d="M106 64H154V88" marker-end="url(#b)"/></g><circle cx="34" cy="92" r="12" fill="var(--fig)"/><circle cx="122" cy="64" r="12" fill="var(--fig)"/><rect x="142" y="92" width="24" height="24" fill="var(--ink)"/></svg></div>
+    <div class="thumb"><svg viewBox="0 0 190 128" role="img" aria-label="Two robots on either side of a wall, each following its own path and meeting only at a door"><path d="M95 6V46M95 82V122" stroke="var(--ink)" stroke-width="5"/><path class="door" d="M95 46V82" stroke="var(--red)" stroke-width="5" stroke-dasharray="5 4"/><g fill="none" stroke="var(--ink)" stroke-width="2"><path d="M34 82V36H64V64H82" marker-end="url(#b)"/><path d="M106 64H154V88" marker-end="url(#b)"/></g><circle class="first" cx="34" cy="92" r="12" fill="var(--fig)"/><circle class="second" cx="122" cy="64" r="12" fill="var(--fig)"/><rect x="142" y="92" width="24" height="24" fill="var(--ink)"/></svg></div>
     <div>
       <h3>Decentralizing Multi-Agent Reinforcement Learning with Temporal Causal Information</h3>
       <p>Jan Corazza, <b>Hadi Partovi Aria</b>, Hyohun Kim, Daniel Neider, Zhe Xu</p>
@@ -365,6 +384,26 @@ function draw(){
 }
 MOVES.forEach(([label,,go],i)=>{const el=document.createElement('button');el.textContent=label;if(i===4)el.className='plain';el.onclick=()=>{s=go();draw()};$('moves').append(el)});
 draw();
+// Motion while scrolling. Visitors who ask their device for less motion get none of it.
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,links=[...document.querySelectorAll('.menu a')];
+if(!still){
+  const reveal=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');e.target.classList.remove('wait');reveal.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('main h2,main h3:not(.row h3,.pub h3,.half h3),main section>p,.row,.news li,.pub,#more li,#teaching li,#service li').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('wait');reveal.observe(el)}});
+  const figures=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>=.6)e.target.classList.add('play');else if(!e.isIntersecting)e.target.classList.remove('play')}),{threshold:[0,.6]});
+  document.querySelectorAll('.thumb').forEach(t=>{
+    figures.observe(t);
+    t.onpointerenter=()=>{if(t.getAnimations({subtree:true}).some(a=>a.playState==='running'))return;t.classList.remove('play');t.getBoundingClientRect();t.classList.add('play')};
+  });
+}
+// Mark the section being read in the menu.
+const mark=()=>{
+  // The reading line sits a third of the way down and slides to the bottom at the end of the page, so short last sections get their turn.
+  const left=root.scrollHeight-innerHeight-scrollY,line=innerHeight*.35+Math.max(0,innerHeight*.65-left),now=links.findLast(a=>document.querySelector(a.hash).getBoundingClientRect().top<line);
+  if(now===links.find(a=>a.hasAttribute('aria-current')))return;
+  links.forEach(a=>a===now?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+  const menu=links[0].parentElement;menu.scrollTo({left:now?now.offsetLeft-menu.offsetLeft-60:0,behavior:still?'auto':'smooth'});
+};
+addEventListener('scroll',mark,{passive:true});mark();
 }
 </script>
 </body>
